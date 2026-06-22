@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.vercel
+*.log
+.DS_Store
+.claude/
+
+# regenerable
+data/raw/
+data/cache/

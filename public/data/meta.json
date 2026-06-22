@@ -1,0 +1,165 @@
+{
+ "axes": {
+  "power_liberty": {
+   "pos": "liberty",
+   "neg": "power",
+   "label": "Government power ⇄ individual liberty"
+  },
+  "federal_state": {
+   "pos": "federal",
+   "neg": "state",
+   "label": "Federal ⇄ state"
+  }
+ },
+ "groups": [
+  "Preamble",
+  "Articles",
+  "Amendments"
+ ],
+ "lenses": [
+  "originalism",
+  "textualism",
+  "living_constitutionalism",
+  "common_law_precedent",
+  "structuralism",
+  "pragmatism",
+  "common_good",
+  "popular_constitutionalism",
+  "critical"
+ ],
+ "lens_display": {
+  "originalism": "Originalism",
+  "textualism": "Textualism",
+  "living_constitutionalism": "Living constitutionalism",
+  "common_law_precedent": "Common-law / precedent",
+  "structuralism": "Structuralism",
+  "pragmatism": "Pragmatism",
+  "common_good": "Common-good",
+  "popular_constitutionalism": "Popular constitutionalism",
+  "critical": "Critical (CLS / CRT / feminist)"
+ },
+ "themes": [
+  {
+   "code": "federalism",
+   "display": "Federalism"
+  },
+  {
+   "code": "separation_of_powers",
+   "display": "Separation of powers"
+  },
+  {
+   "code": "enumerated_powers",
+   "display": "Enumerated powers"
+  },
+  {
+   "code": "commerce",
+   "display": "Commerce"
+  },
+  {
+   "code": "taxing_spending",
+   "display": "Taxing & spending"
+  },
+  {
+   "code": "war_powers",
+   "display": "War powers"
+  },
+  {
+   "code": "executive_power",
+   "display": "Executive power"
+  },
+  {
+   "code": "judicial_review",
+   "display": "Judicial review"
+  },
+  {
+   "code": "free_speech",
+   "display": "Free speech"
+  },
+  {
+   "code": "religion",
+   "display": "Religion"
+  },
+  {
+   "code": "arms",
+   "display": "Arms"
+  },
+  {
+   "code": "due_process",
+   "display": "Due process"
+  },
+  {
+   "code": "equal_protection",
+   "display": "Equal protection"
+  },
+  {
+   "code": "privacy",
+   "display": "Privacy"
+  },
+  {
+   "code": "criminal_procedure",
+   "display": "Criminal procedure"
+  },
+  {
+   "code": "takings_property",
+   "display": "Takings / property"
+  },
+  {
+   "code": "slavery_legacy",
+   "display": "Slavery legacy"
+  },
+  {
+   "code": "voting_suffrage",
+   "display": "Voting / suffrage"
+  },
+  {
+   "code": "citizenship",
+   "display": "Citizenship"
+  },
+  {
+   "code": "elections",
+   "display": "Elections"
+  },
+  {
+   "code": "impeachment",
+   "display": "Impeachment"
+  },
+  {
+   "code": "amendment_process",
+   "display": "Amendment process"
+  },
+  {
+   "code": "emergency_powers",
+   "display": "Emergency powers"
+  },
+  {
+   "code": "state_sovereignty",
+   "display": "State sovereignty"
+  }
+ ],
+ "clause_types": [
+  {
+   "code": "structural",
+   "display": "Structural"
+  },
+  {
+   "code": "rights",
+   "display": "Rights"
+  },
+  {
+   "code": "powers_grant",
+   "display": "Powers-grant"
+  },
+  {
+   "code": "powers_limit",
+   "display": "Powers-limit"
+  },
+  {
+   "code": "procedural",
+   "display": "Procedural"
+  },
+  {
+   "code": "superseded",
+   "display": "Superseded"
+  }
+ ]
+}
