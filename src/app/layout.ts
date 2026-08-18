@@ -41,6 +41,18 @@ export function buildBlocks(clauses: Clause[]): { label: string; group: string; 
   return out;
 }
 
+// Measure a block label at the font the grid draws it with, so narrow blocks (few
+// clauses) are widened enough that their label never overflows into the next block.
+export const LABEL_FONT = "11px system-ui, sans-serif";
+let _measureCtx: CanvasRenderingContext2D | null = null;
+function labelWidth(text: string): number {
+  if (typeof document === "undefined") return text.length * 7;
+  if (!_measureCtx) _measureCtx = document.createElement("canvas").getContext("2d");
+  if (!_measureCtx) return text.length * 7;
+  _measureCtx.font = LABEL_FONT;
+  return _measureCtx.measureText(text).width;
+}
+
 export function computeLayout(
   blocks: { label: string; group: string; clauseIds: string[] }[],
   groupOrder: string[],
@@ -61,7 +73,8 @@ export function computeLayout(
     for (const b of groupBlocks) {
       const cols = Math.min(COLS, Math.max(1, b.clauseIds.length));
       const rows = Math.ceil(b.clauseIds.length / cols);
-      const blockW = cols * PITCH;
+      // widen the block so the label always fits (fixes narrow-block label overlap)
+      const blockW = Math.max(cols * PITCH, Math.ceil(labelWidth(b.label)) + 8);
       const blockH = LABEL_H + rows * PITCH;
       if (x + blockW > containerWidth - PAD && x > PAD) {
         x = PAD;
