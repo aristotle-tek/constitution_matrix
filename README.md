@@ -24,11 +24,24 @@ local data-prep scripts, so **no secrets in production**.
 ## Data pipeline
 
 ```
-data/raw/hsurden_constitution.json   cached structured Constitution (public domain)
+data/source/hsurden_constitution.json   pinned structured Constitution (public domain)
 scripts/build_structure.py  → public/data/units.json + meta.json   (147 clause units, no API)
 scripts/annotate.py         → public/data/annotations.json         (LLM: per-clause lens readings)
 scripts/build_data.py       → public/data/clauses.json             (merge + aggregate both axes)
 ```
+
+Rebuild references and merge existing annotations offline, without an API key:
+
+```bash
+python3 -B scripts/build_structure.py
+python3 -B scripts/build_data.py
+npm test                   # Python 3 stdlib regression tests
+```
+
+Internal IDs describe source paragraphs and remain stable for annotation joins.
+Public `ref` values use canonical article clauses and amendment sections; multiple
+paragraphs may share one citation. See the [citation audit](docs/citation-audit.md)
+for authoritative sources, the source snapshot, numbering rules, and regression coverage.
 
 Each clause is scored on four independent 0–1 magnitudes per reading — **power**, **liberty**,
 **federal**, **state** — from up to nine interpretive-method lenses, plus a clause type (structural,

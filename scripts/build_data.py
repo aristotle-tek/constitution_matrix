@@ -46,8 +46,10 @@ def aggregate(interps, pos, neg):
 
 
 def main():
-    units = json.load(open(UNITS, encoding="utf-8"))
-    ann = {a["id"]: a for a in json.load(open(ANN, encoding="utf-8"))}
+    with open(UNITS, encoding="utf-8") as source:
+        units = json.load(source)
+    with open(ANN, encoding="utf-8") as source:
+        ann = {a["id"]: a for a in json.load(source)}
 
     out = []
     for u in units:
@@ -69,7 +71,8 @@ def main():
             rec["agg"] = {"pl": None, "fs": None}
         out.append(rec)
 
-    json.dump(out, open(OUT, "w"), ensure_ascii=False)
+    with open(OUT, "w", encoding="utf-8") as output:
+        json.dump(out, output, ensure_ascii=False)
     annotated = sum(1 for r in out if r["interpretations"])
     from collections import Counter
     ct = Counter(r["clause_type"] for r in out if r["interpretations"])
@@ -78,7 +81,7 @@ def main():
     print(f"size: {os.path.getsize(OUT)//1024} KB")
     # sanity: marquee clauses
     by = {r["id"]: r for r in out}
-    for cid, name in [("A1.S8.P4", "Commerce"), ("A1.S8.P19", "Necessary&Proper"), ("AM2.P1", "2nd Amend"), ("AM14.S1.P1", "14th §1")]:
+    for cid, name in [("A1.S8.P4", "Commerce"), ("A1.S8.P19", "Necessary&Proper"), ("AM2.P1", "2nd Amend"), ("AM14.P1", "14th §1")]:
         r = by.get(cid)
         if r and r["agg"]["pl"]:
             print(f"  {name:16} {cid:12} pl_signed={r['agg']['pl']['signed']:+.2f} "

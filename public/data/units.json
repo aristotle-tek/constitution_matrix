@@ -204,7 +204,7 @@
   "index": 25,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 1",
+  "ref": "Art. I, §8",
   "text": "The Congress shall have Power:"
  },
  {
@@ -212,7 +212,7 @@
   "index": 26,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 2",
+  "ref": "Art. I, §8, cl. 1",
   "text": "To lay and collect Taxes, Duties, Imposts and Excises, to pay the Debts and provide for the common Defence and general Welfare of the United States; but all Duties, Imposts and Excises shall be uniform throughout the United States;"
  },
  {
@@ -220,7 +220,7 @@
   "index": 27,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 3",
+  "ref": "Art. I, §8, cl. 2",
   "text": "To borrow money on the credit of the United States;"
  },
  {
@@ -228,7 +228,7 @@
   "index": 28,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 4",
+  "ref": "Art. I, §8, cl. 3",
   "text": "To regulate Commerce with foreign Nations, and among the several States, and with the Indian Tribes;"
  },
  {
@@ -236,7 +236,7 @@
   "index": 29,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 5",
+  "ref": "Art. I, §8, cl. 4",
   "text": "To establish an uniform Rule of Naturalization, and uniform Laws on the subject of Bankruptcies throughout the United States;"
  },
  {
@@ -244,7 +244,7 @@
   "index": 30,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 6",
+  "ref": "Art. I, §8, cl. 5",
   "text": "To coin Money, regulate the Value thereof, and of foreign Coin, and fix the Standard of Weights and Measures;"
  },
  {
@@ -252,7 +252,7 @@
   "index": 31,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 7",
+  "ref": "Art. I, §8, cl. 6",
   "text": "To provide for the Punishment of counterfeiting the Securities and current Coin of the United States;"
  },
  {
@@ -260,7 +260,7 @@
   "index": 32,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 8",
+  "ref": "Art. I, §8, cl. 7",
   "text": "To establish Post Offices and Post Roads;"
  },
  {
@@ -268,7 +268,7 @@
   "index": 33,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 9",
+  "ref": "Art. I, §8, cl. 8",
   "text": "To promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries;"
  },
  {
@@ -276,7 +276,7 @@
   "index": 34,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 10",
+  "ref": "Art. I, §8, cl. 9",
   "text": "To constitute Tribunals inferior to the supreme Court;"
  },
  {
@@ -284,7 +284,7 @@
   "index": 35,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 11",
+  "ref": "Art. I, §8, cl. 10",
   "text": "To define and punish Piracies and Felonies committed on the high Seas, and Offenses against the Law of Nations;"
  },
  {
@@ -292,7 +292,7 @@
   "index": 36,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 12",
+  "ref": "Art. I, §8, cl. 11",
   "text": "To declare War, grant Letters of Marque and Reprisal, and make Rules concerning Captures on Land and Water;"
  },
  {
@@ -300,7 +300,7 @@
   "index": 37,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 13",
+  "ref": "Art. I, §8, cl. 12",
   "text": "To raise and support Armies, but no Appropriation of Money to that Use shall be for a longer Term than two Years;"
  },
  {
@@ -308,7 +308,7 @@
   "index": 38,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 14",
+  "ref": "Art. I, §8, cl. 13",
   "text": "To provide and maintain a Navy;"
  },
  {
@@ -316,7 +316,7 @@
   "index": 39,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 15",
+  "ref": "Art. I, §8, cl. 14",
   "text": "To make Rules for the Government and Regulation of the land and naval Forces;"
  },
  {
@@ -324,7 +324,7 @@
   "index": 40,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 16",
+  "ref": "Art. I, §8, cl. 15",
   "text": "To provide for calling forth the Militia to execute the Laws of the Union, suppress Insurrections and repel Invasions;"
  },
  {
@@ -332,7 +332,7 @@
   "index": 41,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 17",
+  "ref": "Art. I, §8, cl. 16",
   "text": "To provide for organizing, arming, and disciplining the Militia, and for governing such Part of them as may be employed in the Service of the United States, reserving to the States respectively, the Appointment of the Officers, and the Authority of training the Militia according to the discipline prescribed by Congress;"
  },
  {
@@ -340,7 +340,7 @@
   "index": 42,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 18",
+  "ref": "Art. I, §8, cl. 17",
   "text": "To exercise exclusive Legislation in all Cases whatsoever, over such District (not exceeding ten Miles square) as may, by Cession of particular States, and the acceptance of Congress, become the Seat of the Government of the United States, and to exercise like Authority over all Places purchased by the Consent of the Legislature of the State in which the Same shall be, for the Erection of Forts, Magazines, Arsenals, dock-Yards, and other needful Buildings; And"
  },
  {
@@ -348,7 +348,7 @@
   "index": 43,
   "group": "Articles",
   "label": "Article I",
-  "ref": "Art. I, §8, cl. 19",
+  "ref": "Art. I, §8, cl. 18",
   "text": "To make all Laws which shall be necessary and proper for carrying into Execution the foregoing Powers, and all other Powers vested by this Constitution in the Government of the United States, or in any Department or Officer thereof."
  },
  {
@@ -508,7 +508,7 @@
   "index": 63,
   "group": "Articles",
   "label": "Article II",
-  "ref": "Art. II, §1, cl. 9",
+  "ref": "Art. II, §1, cl. 8",
   "text": "\"I do solemnly swear (or affirm) that I will faithfully execute the Office of President of the United States, and will to the best of my Ability, preserve, protect and defend the Constitution of the United States.\""
  },
  {
@@ -732,7 +732,7 @@
   "index": 91,
   "group": "Amendments",
   "label": "Amendment 5",
-  "ref": "Amend. 5, cl. 1",
+  "ref": "Amend. 5",
   "text": "No person shall be held to answer for a capital, or otherwise infamous crime, unless on a presentment or indictment of a Grand Jury, except in cases arising in the land or naval forces, or in the Militia, when in actual service in time of War or public danger;"
  },
  {
@@ -740,7 +740,7 @@
   "index": 92,
   "group": "Amendments",
   "label": "Amendment 5",
-  "ref": "Amend. 5, cl. 2",
+  "ref": "Amend. 5",
   "text": "nor shall any person be subject for the same offense to be twice put in jeopardy of life or limb;"
  },
  {
@@ -748,7 +748,7 @@
   "index": 93,
   "group": "Amendments",
   "label": "Amendment 5",
-  "ref": "Amend. 5, cl. 3",
+  "ref": "Amend. 5",
   "text": "nor shall be compelled in any criminal case to be a witness against himself, nor be deprived of life, liberty, or property, without due process of law;"
  },
  {
@@ -756,7 +756,7 @@
   "index": 94,
   "group": "Amendments",
   "label": "Amendment 5",
-  "ref": "Amend. 5, cl. 4",
+  "ref": "Amend. 5",
   "text": "nor shall private property be taken for public use, without just compensation."
  },
  {
@@ -812,7 +812,7 @@
   "index": 101,
   "group": "Amendments",
   "label": "Amendment 12",
-  "ref": "Amend. 12, cl. 1",
+  "ref": "Amend. 12",
   "text": "The Electors shall meet in their respective states, and vote by ballot for President and Vice-President, one of whom, at least, shall not be an inhabitant of the same state with themselves; they shall name in their ballots the person voted for as President, and in distinct ballots the person voted for as Vice-President, and they shall make distinct lists of all persons voted for as President, and of all persons voted for as Vice-President and of the number of votes for each, which lists they shall sign and certify, and transmit sealed to the seat of the government of the United States, directed to the President of the Senate;"
  },
  {
@@ -820,7 +820,7 @@
   "index": 102,
   "group": "Amendments",
   "label": "Amendment 12",
-  "ref": "Amend. 12, cl. 2",
+  "ref": "Amend. 12",
   "text": "The President of the Senate shall, in the presence of the Senate and House of Representatives, open all the certificates and the votes shall then be counted;"
  },
  {
@@ -828,7 +828,7 @@
   "index": 103,
   "group": "Amendments",
   "label": "Amendment 12",
-  "ref": "Amend. 12, cl. 3",
+  "ref": "Amend. 12",
   "text": "The person having the greatest Number of votes for President, shall be the President, if such number be a majority of the whole number of Electors appointed; and if no person have such majority, then from the persons having the highest numbers not exceeding three on the list of those voted for as President, the House of Representatives shall choose immediately, by ballot, the President. But in choosing the President, the votes shall be taken by states, the representation from each state having one vote; a quorum for this purpose shall consist of a member or members from two-thirds of the states, and a majority of all the states shall be necessary to a choice. And if the House of Representatives shall not choose a President whenever the right of choice shall devolve upon them, before the fourth day of March next following, then the Vice-President shall act as President, as in the case of the death or other constitutional disability of the President."
  },
  {
@@ -836,7 +836,7 @@
   "index": 104,
   "group": "Amendments",
   "label": "Amendment 12",
-  "ref": "Amend. 12, cl. 4",
+  "ref": "Amend. 12",
   "text": "The person having the greatest number of votes as Vice-President, shall be the Vice- President, if such number be a majority of the whole number of Electors appointed, and if no person have a majority, then from the two highest numbers on the list, the Senate shall choose the Vice-President; a quorum for the purpose shall consist of two-thirds of the whole number of Senators, and a majority of the whole number shall be necessary to a choice. But no person constitutionally ineligible to the office of President shall be eligible to that of Vice-President of the United States."
  },
  {
@@ -844,7 +844,7 @@
   "index": 105,
   "group": "Amendments",
   "label": "Amendment 13",
-  "ref": "Amend. 13, cl. 1",
+  "ref": "Amend. 13, §1",
   "text": "1. Neither slavery nor involuntary servitude, except as a punishment for crime whereof the party shall have been duly convicted, shall exist within the United States, or any place subject to their jurisdiction."
  },
  {
@@ -852,7 +852,7 @@
   "index": 106,
   "group": "Amendments",
   "label": "Amendment 13",
-  "ref": "Amend. 13, cl. 2",
+  "ref": "Amend. 13, §2",
   "text": "2. Congress shall have power to enforce this article by appropriate legislation."
  },
  {
@@ -860,7 +860,7 @@
   "index": 107,
   "group": "Amendments",
   "label": "Amendment 14",
-  "ref": "Amend. 14, cl. 1",
+  "ref": "Amend. 14, §1",
   "text": "1. All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States and of the State wherein they reside. No State shall make or enforce any law which shall abridge the privileges or immunities of citizens of the United States; nor shall any State deprive any person of life, liberty, or property, without due process of law; nor deny to any person within its jurisdiction the equal protection of the laws."
  },
  {
@@ -868,7 +868,7 @@
   "index": 108,
   "group": "Amendments",
   "label": "Amendment 14",
-  "ref": "Amend. 14, cl. 2",
+  "ref": "Amend. 14, §2",
   "text": "2. Representatives shall be apportioned among the several States according to their respective numbers, counting the whole number of persons in each State, excluding Indians not taxed. But when the right to vote at any election for the choice of electors for President and Vice-President of the United States, Representatives in Congress, the Executive and Judicial officers of a State, or the members of the Legislature thereof, is denied to any of the male inhabitants of such State, being twenty-one years of age, and citizens of the United States, or in any way abridged, except for participation in rebellion, or other crime, the basis of representation therein shall be reduced in the proportion which the number of such male citizens shall bear to the whole number of male citizens twenty-one years of age in such State."
  },
  {
@@ -876,7 +876,7 @@
   "index": 109,
   "group": "Amendments",
   "label": "Amendment 14",
-  "ref": "Amend. 14, cl. 3",
+  "ref": "Amend. 14, §3",
   "text": "3. No person shall be a Senator or Representative in Congress, or elector of President and Vice-President, or hold any office, civil or military, under the United States, or under any State, who, having previously taken an oath, as a member of Congress, or as an officer of the United States, or as a member of any State legislature, or as an executive or judicial officer of any State, to support the Constitution of the United States, shall have engaged in insurrection or rebellion against the same, or given aid or comfort to the enemies thereof. But Congress may by a vote of two-thirds of each House, remove such disability."
  },
  {
@@ -884,7 +884,7 @@
   "index": 110,
   "group": "Amendments",
   "label": "Amendment 14",
-  "ref": "Amend. 14, cl. 4",
+  "ref": "Amend. 14, §4",
   "text": "4. The validity of the public debt of the United States, authorized by law, including debts incurred for payment of pensions and bounties for services in suppressing insurrection or rebellion, shall not be questioned. But neither the United States nor any State shall assume or pay any debt or obligation incurred in aid of insurrection or rebellion against the United States, or any claim for the loss or emancipation of any slave; but all such debts, obligations and claims shall be held illegal and void."
  },
  {
@@ -892,7 +892,7 @@
   "index": 111,
   "group": "Amendments",
   "label": "Amendment 14",
-  "ref": "Amend. 14, cl. 5",
+  "ref": "Amend. 14, §5",
   "text": "5. The Congress shall have power to enforce, by appropriate legislation, the provisions of this article."
  },
  {
@@ -900,7 +900,7 @@
   "index": 112,
   "group": "Amendments",
   "label": "Amendment 15",
-  "ref": "Amend. 15, cl. 1",
+  "ref": "Amend. 15, §1",
   "text": "1. The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of race, color, or previous condition of servitude."
  },
  {
@@ -908,7 +908,7 @@
   "index": 113,
   "group": "Amendments",
   "label": "Amendment 15",
-  "ref": "Amend. 15, cl. 2",
+  "ref": "Amend. 15, §2",
   "text": "2. The Congress shall have power to enforce this article by appropriate legislation."
  },
  {
@@ -924,7 +924,7 @@
   "index": 115,
   "group": "Amendments",
   "label": "Amendment 17",
-  "ref": "Amend. 17, cl. 1",
+  "ref": "Amend. 17",
   "text": "The Senate of the United States shall be composed of two Senators from each State, elected by the people thereof, for six years; and each Senator shall have one vote. The electors in each State shall have the qualifications requisite for electors of the most numerous branch of the State legislatures."
  },
  {
@@ -932,7 +932,7 @@
   "index": 116,
   "group": "Amendments",
   "label": "Amendment 17",
-  "ref": "Amend. 17, cl. 2",
+  "ref": "Amend. 17",
   "text": "When vacancies happen in the representation of any State in the Senate, the executive authority of such State shall issue writs of election to fill such vacancies: Provided, That the legislature of any State may empower the executive thereof to make temporary appointments until the people fill the vacancies by election as the legislature may direct."
  },
  {
@@ -940,7 +940,7 @@
   "index": 117,
   "group": "Amendments",
   "label": "Amendment 17",
-  "ref": "Amend. 17, cl. 3",
+  "ref": "Amend. 17",
   "text": "This amendment shall not be so construed as to affect the election or term of any Senator chosen before it becomes valid as part of the Constitution."
  },
  {
@@ -948,7 +948,7 @@
   "index": 118,
   "group": "Amendments",
   "label": "Amendment 18",
-  "ref": "Amend. 18, cl. 1",
+  "ref": "Amend. 18, §1",
   "text": "1. After one year from the ratification of this article the manufacture, sale, or transportation of intoxicating liquors within, the importation thereof into, or the exportation thereof from the United States and all territory subject to the jurisdiction thereof for beverage purposes is hereby prohibited."
  },
  {
@@ -956,7 +956,7 @@
   "index": 119,
   "group": "Amendments",
   "label": "Amendment 18",
-  "ref": "Amend. 18, cl. 2",
+  "ref": "Amend. 18, §2",
   "text": "2. The Congress and the several States shall have concurrent power to enforce this article by appropriate legislation."
  },
  {
@@ -964,7 +964,7 @@
   "index": 120,
   "group": "Amendments",
   "label": "Amendment 18",
-  "ref": "Amend. 18, cl. 3",
+  "ref": "Amend. 18, §3",
   "text": "3. This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress."
  },
  {
@@ -972,7 +972,7 @@
   "index": 121,
   "group": "Amendments",
   "label": "Amendment 19",
-  "ref": "Amend. 19, cl. 1",
+  "ref": "Amend. 19",
   "text": "The right of citizens of the United States to vote shall not be denied or abridged by the United States or by any State on account of sex."
  },
  {
@@ -980,7 +980,7 @@
   "index": 122,
   "group": "Amendments",
   "label": "Amendment 19",
-  "ref": "Amend. 19, cl. 2",
+  "ref": "Amend. 19",
   "text": "Congress shall have power to enforce this article by appropriate legislation."
  },
  {
@@ -988,7 +988,7 @@
   "index": 123,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 1",
+  "ref": "Amend. 20, §1",
   "text": "1. The terms of the President and Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and the terms of their successors shall then begin."
  },
  {
@@ -996,7 +996,7 @@
   "index": 124,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 2",
+  "ref": "Amend. 20, §2",
   "text": "2. The Congress shall assemble at least once in every year, and such meeting shall begin at noon on the 3d day of January, unless they shall by law appoint a different day."
  },
  {
@@ -1004,7 +1004,7 @@
   "index": 125,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 3",
+  "ref": "Amend. 20, §3",
   "text": "3. If, at the time fixed for the beginning of the term of the President, the President elect shall have died, the Vice President elect shall become President. If a President shall not have been chosen before the time fixed for the beginning of his term, or if the President elect shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified; and the Congress may by law provide for the case wherein neither a President elect nor a Vice President elect shall have qualified, declaring who shall then act as President, or the manner in which one who is to act shall be selected, and such person shall act accordingly until a President or Vice President shall have qualified."
  },
  {
@@ -1012,7 +1012,7 @@
   "index": 126,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 4",
+  "ref": "Amend. 20, §4",
   "text": "4. The Congress may by law provide for the case of the death of any of the persons from whom the House of Representatives may choose a President whenever the right of choice shall have devolved upon them, and for the case of the death of any of the persons from whom the Senate may choose a Vice President whenever the right of choice shall have devolved upon them."
  },
  {
@@ -1020,7 +1020,7 @@
   "index": 127,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 5",
+  "ref": "Amend. 20, §5",
   "text": "5. Sections 1 and 2 shall take effect on the 15th day of October following the ratification of this article."
  },
  {
@@ -1028,7 +1028,7 @@
   "index": 128,
   "group": "Amendments",
   "label": "Amendment 20",
-  "ref": "Amend. 20, cl. 6",
+  "ref": "Amend. 20, §6",
   "text": "6. This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission."
  },
  {
@@ -1036,7 +1036,7 @@
   "index": 129,
   "group": "Amendments",
   "label": "Amendment 21",
-  "ref": "Amend. 21, cl. 1",
+  "ref": "Amend. 21, §1",
   "text": "1. The eighteenth article of amendment to the Constitution of the United States is hereby repealed."
  },
  {
@@ -1044,7 +1044,7 @@
   "index": 130,
   "group": "Amendments",
   "label": "Amendment 21",
-  "ref": "Amend. 21, cl. 2",
+  "ref": "Amend. 21, §2",
   "text": "2. The transportation or importation into any State, Territory, or possession of the United States for delivery or use therein of intoxicating liquors, in violation of the laws thereof, is hereby prohibited."
  },
  {
@@ -1052,7 +1052,7 @@
   "index": 131,
   "group": "Amendments",
   "label": "Amendment 21",
-  "ref": "Amend. 21, cl. 3",
+  "ref": "Amend. 21, §3",
   "text": "3. The article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by conventions in the several States, as provided in the Constitution, within seven years from the date of the submission hereof to the States by the Congress."
  },
  {
@@ -1060,7 +1060,7 @@
   "index": 132,
   "group": "Amendments",
   "label": "Amendment 22",
-  "ref": "Amend. 22, cl. 1",
+  "ref": "Amend. 22, §1",
   "text": "1. No person shall be elected to the office of the President more than twice, and no person who has held the office of President, or acted as President, for more than two years of a term to which some other person was elected President shall be elected to the office of the President more than once. But this Article shall not apply to any person holding the office of President, when this Article was proposed by the Congress, and shall not prevent any person who may be holding the office of President, or acting as President, during the term within which this Article becomes operative from holding the office of President or acting as President during the remainder of such term."
  },
  {
@@ -1068,7 +1068,7 @@
   "index": 133,
   "group": "Amendments",
   "label": "Amendment 22",
-  "ref": "Amend. 22, cl. 2",
+  "ref": "Amend. 22, §2",
   "text": "2. This article shall be inoperative unless it shall have been ratified as an amendment to the Constitution by the legislatures of three-fourths of the several States within seven years from the date of its submission to the States by the Congress."
  },
  {
@@ -1076,7 +1076,7 @@
   "index": 134,
   "group": "Amendments",
   "label": "Amendment 23",
-  "ref": "Amend. 23, cl. 1",
+  "ref": "Amend. 23, §1",
   "text": "1. The District constituting the seat of Government of the United States shall appoint in such manner as the Congress may direct: A number of electors of President and Vice President equal to the whole number of Senators and Representatives in Congress to which the District would be entitled if it were a State, but in no event more than the least populous State; they shall be in addition to those appointed by the States, but they shall be considered, for the purposes of the election of President and Vice President, to be electors appointed by a State; and they shall meet in the District and perform such duties as provided by the twelfth article of amendment."
  },
  {
@@ -1084,7 +1084,7 @@
   "index": 135,
   "group": "Amendments",
   "label": "Amendment 23",
-  "ref": "Amend. 23, cl. 2",
+  "ref": "Amend. 23, §2",
   "text": "2. The Congress shall have power to enforce this article by appropriate legislation."
  },
  {
@@ -1092,7 +1092,7 @@
   "index": 136,
   "group": "Amendments",
   "label": "Amendment 24",
-  "ref": "Amend. 24, cl. 1",
+  "ref": "Amend. 24, §1",
   "text": "1. The right of citizens of the United States to vote in any primary or other election for President or Vice President, for electors for President or Vice President, or for Senator or"
  },
  {
@@ -1100,7 +1100,7 @@
   "index": 137,
   "group": "Amendments",
   "label": "Amendment 24",
-  "ref": "Amend. 24, cl. 2",
+  "ref": "Amend. 24, §1",
   "text": "Representative in Congress, shall not be denied or abridged by the United States or any State by reason of failure to pay any poll tax or other tax."
  },
  {
@@ -1108,7 +1108,7 @@
   "index": 138,
   "group": "Amendments",
   "label": "Amendment 24",
-  "ref": "Amend. 24, cl. 3",
+  "ref": "Amend. 24, §2",
   "text": "2. The Congress shall have power to enforce this article by appropriate legislation."
  },
  {
@@ -1116,7 +1116,7 @@
   "index": 139,
   "group": "Amendments",
   "label": "Amendment 25",
-  "ref": "Amend. 25, cl. 1",
+  "ref": "Amend. 25, §1",
   "text": "1. In case of the removal of the President from office or of his death or resignation, the Vice President shall become President."
  },
  {
@@ -1124,7 +1124,7 @@
   "index": 140,
   "group": "Amendments",
   "label": "Amendment 25",
-  "ref": "Amend. 25, cl. 2",
+  "ref": "Amend. 25, §2",
   "text": "2. Whenever there is a vacancy in the office of the Vice President, the President shall nominate a Vice President who shall take office upon confirmation by a majority vote of both Houses of Congress."
  },
  {
@@ -1132,7 +1132,7 @@
   "index": 141,
   "group": "Amendments",
   "label": "Amendment 25",
-  "ref": "Amend. 25, cl. 3",
+  "ref": "Amend. 25, §3",
   "text": "3. Whenever the President transmits to the President pro tempore of the Senate and the Speaker of the House of Representatives his written declaration that he is unable to discharge the powers and duties of his office, and until he transmits to them a written declaration to the contrary, such powers and duties shall be discharged by the Vice President as Acting President."
  },
  {
@@ -1140,7 +1140,7 @@
   "index": 142,
   "group": "Amendments",
   "label": "Amendment 25",
-  "ref": "Amend. 25, cl. 4",
+  "ref": "Amend. 25, §4",
   "text": "4. Whenever the Vice President and a majority of either the principal officers of the executive departments or of such other body as Congress may by law provide, transmit to the President pro tempore of the Senate and the Speaker of the House of Representatives their written declaration that the President is unable to discharge the powers and duties of his office, the Vice President shall immediately assume the powers and duties of the office as Acting President."
  },
  {
@@ -1148,7 +1148,7 @@
   "index": 143,
   "group": "Amendments",
   "label": "Amendment 25",
-  "ref": "Amend. 25, cl. 5",
+  "ref": "Amend. 25, §4",
   "text": "Thereafter, when the President transmits to the President pro tempore of the Senate and the Speaker of the House of Representatives his written declaration that no inability exists, he shall resume the powers and duties of his office unless the Vice President and a majority of either the principal officers of the executive department or of such other body as Congress may by law provide, transmit within four days to the President pro tempore of the Senate and the Speaker of the House of Representatives their written declaration that the President is unable to discharge the powers and duties of his office. Thereupon Congress shall decide the issue, assembling within forty eight hours for that purpose if not in session. If the Congress, within twenty one days after receipt of the latter written declaration, or, if Congress is not in session, within twenty one days after Congress is required to assemble, determines by two thirds vote of both Houses that the President is unable to discharge the powers and duties of his office, the Vice President shall continue to discharge the same as Acting President; otherwise, the President shall resume the powers and duties of his office."
  },
  {
@@ -1156,7 +1156,7 @@
   "index": 144,
   "group": "Amendments",
   "label": "Amendment 26",
-  "ref": "Amend. 26, cl. 1",
+  "ref": "Amend. 26, §1",
   "text": "1. The right of citizens of the United States, who are eighteen years of age or older, to vote shall not be denied or abridged by the United States or by any State on account of age."
  },
  {
@@ -1164,7 +1164,7 @@
   "index": 145,
   "group": "Amendments",
   "label": "Amendment 26",
-  "ref": "Amend. 26, cl. 2",
+  "ref": "Amend. 26, §2",
   "text": "2. The Congress shall have power to enforce this article by appropriate legislation."
  },
  {
